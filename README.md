@@ -81,6 +81,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [problem-solver-specialist](./plugins/problem-solver-specialist)
 - [reviewer-author-loop](./plugins/reviewer-author-loop)
 - [studio-coach](./plugins/studio-coach)
+- [tivrin-job-search](https://github.com/Tivrin/tivrin-claude-cursor-skills) - Zero-auth Streamable HTTP MCP skill (`https://tivrin.com/mcp/public`) for live direct-employer job search across 600,000+ open roles, native-currency stated salary benchmarks, and ATS resume-vs-JD audits.
 - [tree-ring-memory](https://github.com/TerminallyLazy/tree-ring-memory-claude-plugin)
 - [ultrathink](./plugins/ultrathink)
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) - Self-correcting memory, 17 skills, 6 agents, 16 commands, 23 hooks. Context engineering, parallel worktrees, and agent teams.
